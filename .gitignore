@@ -1,0 +1,30 @@
+# Operating system and editor files
+.DS_Store
+.buildpath
+.project
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+.settings/
+.project
+*.swp
+*~
+
+# Private working notes
+_internal/
+private/
+drafts/
+
+# Files that never belong in this repository
+.env*
+*.ini
+*.key
+*.pem
+*.p12
+*.p8
+*.jks
+*.keystore
+*.sql
+*.log
+*.json
