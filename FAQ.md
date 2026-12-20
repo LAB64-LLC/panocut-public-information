@@ -14,6 +14,10 @@ LAB64 LLC. The official website is [panocut.com](https://panocut.com/).
 
 The one published by LAB64 LLC: [`com.lab64.panocut` on Google Play](https://play.google.com/store/apps/details?id=com.lab64.panocut) and [ID 1524841057 on the App Store](https://apps.apple.com/us/app/panocut-carousel-grid-maker/id1524841057). Other apps use similar names.
 
+### Which Android and iOS versions does PanoCut need?
+
+Android 8.0 or later, or iOS 16.6 or later. See the [Android](ANDROID-APP.md) and [iOS](IOS-APP.md) pages.
+
 ### Is PanoCut free?
 
 It is free to download, with ads. Some features are free with a watermark, which you can remove by watching an ad or paying. See [in-app purchases](FEATURES.md#in-app-purchases).

@@ -11,7 +11,7 @@ PanoCut is a photo splitter and editor for Android and iOS. Its main job is to c
 | Category | Photo editing, Instagram carousel and grid maker |
 | Platforms | [Android](ANDROID-APP.md), [iPhone and iPad](IOS-APP.md) |
 | Price | Free to download, with ads and in-app purchases |
-| First App Store release | September 2020 |
+| First released | iOS: September 2020. Android: September 2022 |
 | Website | [panocut.com](https://panocut.com/), in English, Spanish, Portuguese, German, French and Russian |
 | Support | support@lab64.am |
 

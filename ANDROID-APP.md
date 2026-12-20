@@ -9,8 +9,10 @@ PanoCut is available for Android on Google Play as **PanoCut: Carousel & Grid Ma
 | Package name | `com.lab64.panocut` |
 | Price | Free, with ads and in-app purchases |
 | Content rating | Everyone |
-| Downloads | 10K+ |
-| Last updated | 7 December 2026 |
+| Downloads | 10,000+ |
+| Requires | Android 8.0 or later |
+| Version | 6.7.5 (7 December 2026) |
+| First released | 11 September 2022 |
 
 These details were read from the listing on 20 December 2026. Google Play shows whether the app supports your device.
 

@@ -10,6 +10,7 @@ PanoCut is available on the App Store as **PanoCut: Carousel & Grid Maker**, pub
 | Price | Free, with ads and in-app purchases |
 | Requires | iOS 16.6 or iPadOS 16.6, or later |
 | Version | 6.7.5 (8 December 2026) |
+| First released | 6 September 2020 |
 | Size | About 101 MB |
 | App language | English |
 | Age rating | 4+ |
