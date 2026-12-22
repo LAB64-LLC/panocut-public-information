@@ -19,6 +19,8 @@ Use this page to find the right guide for a question or term.
 | How do I split a photo without losing quality? | [Image quality](IMAGE-QUALITY-GUIDE.md) |
 | How do I make a photo collage? | [Collage guide](COLLAGE-GUIDE.md) |
 | Does PanoCut have collage templates? | [Collage guide](COLLAGE-GUIDE.md#does-panocut-have-collage-templates) |
+| How do I get a photo from a video? | [Video frame guide](VIDEO-FRAME-GUIDE.md#can-i-get-a-photo-from-a-video-with-panocut) |
+| How do I turn a video into an Instagram carousel? | [Video frame guide](VIDEO-FRAME-GUIDE.md#how-do-i-make-a-carousel-from-a-video-frame) |
 | Which AI tools does PanoCut have? | [AI features](AI-FEATURES.md#which-ai-tools-does-panocut-have) |
 | Is PanoCut free? | [Features](FEATURES.md#is-panocut-free) |
 | Are my photos uploaded when I cut them? | [Privacy](PRIVACY-AND-SECURITY.md#are-my-photos-uploaded-when-i-cut-them) |
@@ -30,6 +32,7 @@ Use this page to find the right guide for a question or term.
 - **Seamless carousel:** a carousel whose slides form one continuous picture.
 - **Panorama split:** cutting a wide photo into vertical slices. Also called a panorama cut, crop or slice.
 - **Grid slice:** one photo cut into tiles for a profile. Also called a grid post, puzzle feed or giant square.
+- **Video frame cutter:** a tool that saves one frame of a video as a still image. Also called a frame grabber, frame extractor or video-to-photo tool.
 - **Free-form collage:** photos placed by hand on a canvas, without a template.
 - **Aspect ratio:** an image's width compared with its height, such as 4:5.
 - **Upscaling:** increasing an image's pixel dimensions.

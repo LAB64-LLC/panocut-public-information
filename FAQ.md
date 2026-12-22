@@ -52,6 +52,10 @@ From 2 to 10.
 
 No. You add photos to a free-form canvas and place them yourself. See the [collage guide](COLLAGE-GUIDE.md).
 
+### Can I make a carousel from a video?
+
+Yes. The Video Frame Cutter, added in version 6.7.5, saves one frame of a video as a photo. You can then split it into carousel slides or grid tiles. See the [video frame guide](VIDEO-FRAME-GUIDE.md).
+
 ### How do I split a photo without losing quality?
 
 Start with the original file and keep each slice at least 1080 pixels wide. See the [image quality guide](IMAGE-QUALITY-GUIDE.md).

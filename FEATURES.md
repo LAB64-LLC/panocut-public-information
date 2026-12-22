@@ -13,6 +13,7 @@ Checked on 20 December 2026 against [panocut.com](https://panocut.com/), the sto
 | Grid | Cuts a photo into tiles for your profile, such as 3×1, 2×2 or 3×3 | [Grid guide](INSTAGRAM-GRID-GUIDE.md) |
 | Story | Crops a photo to the 9:16 Story shape | [Image sizes](INSTAGRAM-IMAGE-SIZES.md) |
 | Collage | Lets you place extra photos freely on top of a photo. There are no templates | [Collage guide](COLLAGE-GUIDE.md) |
+| Video Frame Cutter | Saves one frame of a video as a photo, which you can then cut into a carousel or grid | [Video frame guide](VIDEO-FRAME-GUIDE.md) |
 
 A photo can be split into **2 to 10 pieces**. The slice ratios in the app are **4:5, 3:4, 1:1 and 1.91:1**.
 
@@ -23,7 +24,7 @@ A photo can be split into **2 to 10 pieces**. The slice ratios in the app are **
 - **Blur:** blur effects
 - **Paint:** draw on the image
 - **Text and stickers:** add text, emoji or stickers
-- **Video frames:** extract a frame from a video and crop it, added in the [December 2026 update](CHANGELOG.md)
+- **Video frames:** scrub a video frame by frame, save a frame as a photo and crop it, added in the [December 2026 update](CHANGELOG.md). See the [video frame guide](VIDEO-FRAME-GUIDE.md)
 
 See the official page on [filters and adjustments](https://panocut.com/futures/free-photo-filters/).
 

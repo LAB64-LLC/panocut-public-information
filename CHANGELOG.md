@@ -21,6 +21,10 @@ Current notes: [Google Play](https://play.google.com/store/apps/details?id=com.l
 
 These dates are for the pages in this repository, not for the app.
 
+### 22 December 2026
+
+- Added the [video frame guide](VIDEO-FRAME-GUIDE.md) for the Video Frame Cutter and linked it from the README, features, how it works, FAQ and topic index.
+
 ### 20 December 2026
 
 - Published this documentation: product pages and Instagram guides. The current app version was 6.7.5.

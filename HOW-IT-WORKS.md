@@ -6,6 +6,8 @@ The workflow has four steps: choose a photo, set the cut, preview and save, then
 
 Open PanoCut and pick an image from your gallery. Start with the original file if you have it, because a copy saved from a chat app or social network is often smaller. The [image quality guide](IMAGE-QUALITY-GUIDE.md) explains how many pixels you need.
 
+If the moment you want is only in a video, use the **Video Frame Cutter** to save one frame as a photo, then continue with step 2. See the [video frame guide](VIDEO-FRAME-GUIDE.md).
+
 ## 2. Set the cut
 
 Pick the type of split that fits your post:
@@ -47,6 +49,7 @@ PanoCut saves the images and can open Instagram for you. You then create the pos
 - [Create a seamless carousel](INSTAGRAM-CAROUSEL-GUIDE.md)
 - [Build a profile grid](INSTAGRAM-GRID-GUIDE.md)
 - [Make a collage](COLLAGE-GUIDE.md)
+- [Turn a video frame into a carousel](VIDEO-FRAME-GUIDE.md)
 
 There is also a [video demo on YouTube](https://www.youtube.com/watch?v=Xhc6UYIfib4).
 

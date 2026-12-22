@@ -23,6 +23,7 @@ Other apps use similar names. The official one is published by **LAB64 LLC**.
 | Divide one image into several carousel slides | [Instagram carousel guide](INSTAGRAM-CAROUSEL-GUIDE.md) |
 | Spread one photo across your profile | [Instagram grid guide](INSTAGRAM-GRID-GUIDE.md) |
 | Place several photos on one canvas | [Collage guide](COLLAGE-GUIDE.md) |
+| Turn a video frame into a carousel or grid | [Video frame guide](VIDEO-FRAME-GUIDE.md) |
 | Find the right dimensions or ratio | [Instagram image sizes](INSTAGRAM-IMAGE-SIZES.md) |
 | Keep slices sharp | [Image quality guide](IMAGE-QUALITY-GUIDE.md) |
 | Upscale, expand or clean up a photo | [AI features](AI-FEATURES.md) |
